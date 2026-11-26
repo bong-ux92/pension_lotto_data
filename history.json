@@ -1,5 +1,25 @@
 [
   {
+    "drawNo": 343,
+    "group": 1,
+    "numbers": [
+      5,
+      7,
+      4,
+      1,
+      6,
+      9
+    ],
+    "bonusNumbers": [
+      1,
+      5,
+      2,
+      4,
+      4,
+      8
+    ]
+  },
+  {
     "drawNo": 342,
     "group": 4,
     "numbers": [
